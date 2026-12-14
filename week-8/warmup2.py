@@ -5,3 +5,4 @@ try:
     print(f"Result: {result}")
 except ZeroDivisionError:
     print("Can't divide by zero — please try a non-zero denominator.")
+#checking new pull merge
